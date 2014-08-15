@@ -46,7 +46,7 @@ Aspek yang diperhatikan
 Butir pekerjaan
 ===============
 
-* Pembuatan CA
+* Pembuatan sertifikat CA
 * Tata kelola titik siMAYA-L
   * CRUD titik siMAYA-L
   * Pasang/ubah/hapus sertifikat (sertifikat .PEM)
