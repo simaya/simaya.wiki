@@ -36,4 +36,29 @@ Saat siMAYA-L terhubung ke siMAYA, semua data berikut ini disinkronisasi:
 
 Semua data terkait `username` diberi *namespace* sesuai dengan id siMAYA-L.
 
+Aspek yang diperhatikan
+=======================
 
+* Keamanan data
+* Efisiensi pertukaran data
+* Kecepatan sinkronisasi
+
+Butir pekerjaan
+===============
+
+* Pembuatan CA
+* Tata kelola titik siMAYA-L
+  * CRUD titik siMAYA-L
+  * Pasang/ubah/hapus sertifikat (sertifikat .PEM)
+* Koneksi titik siMAYA-L ke siMAYA
+  * otentikasi
+  * persiapan server
+* Tata kelola pemaketan data siap kirim
+* Ekstrak data:
+  * di siMAYA-L
+  * di siMAYA
+
+Diluar skup
+===========
+* Pengelolaan CA
+* Proses penerbitan sertifikat
