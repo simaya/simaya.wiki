@@ -1,3 +1,12 @@
+# Keterangan
+* `sender`: Penandatangan surat (Isian "atas nama")
+* `originator`: Orang yang mengetikkan surat
+* `currentReviewer`: Pemeriksa surat saat ini
+
+![](http://oi59.tinypic.com/xblh1d.jpg)
+
+Notifikasi dikirim oleh "Pengirim" dan ditujukan kepada "Penerima". "Teks" muncul dalam dialog notifikasi di layar.
+
 # Tindakan
 * Mengirim surat
   * Untuk penandatangan surat
@@ -8,3 +17,41 @@
     * Pengirim: "TU"
     * Penerima: "TU penerima"
     * Teks: "Ada surat yang perlu diterima"
+* Menolak surat
+  * Untuk pengirim
+    * Pengirim: "TU penerima"
+    * Penerima: `originator` + `sender` + "TU pengirim"
+    * Teks: "Surat Anda ditolak"
+* Menerima surat
+  * Untuk penerima
+    * Pengirim: "TU penerima"
+    * Penerima: "Penerima surat"
+    * Teks: "Ada surat baru dari <Pengirim Surat>"
+  * Untuk pengirim
+    * Pengirim: "TU penerima"
+    * Penerima: `sender`
+    * Teks: "Surat untuk <Penerima> sudah diterima"
+* Menolak surat dalam pemeriksaan
+  * Untuk pembuat surat
+    * Pengirim: `currentReviewer`
+    * Penerima: `originator` + pemeriksa sebelumnya jika ada
+    * Teks: "Surat Anda ditolak dalam pemeriksaan"
+* Membuat surat
+  * Untuk pemeriksa surat
+    * Pengirim: `originator`
+    * Penerima: pemeriksa surat pertama
+    * Teks: "Ada surat yang perlu diperiksa"
+* Menyetujui surat dalam pemeriksaan
+  * Untuk pembuat surat
+    * Pengirim: `currentReviewer`
+    * Penerima: `originator`
+    * Teks: "Surat Anda lolos dalam tahapan pemeriksaan"
+  * Untuk pemeriksa surat berikutnya
+    * Pengirim: `currentReviewer`
+    * Penerima: pemeriksa berikutnya
+    * Teks: "Ada surat yang perlu diperiksa"
+* Menyetujui surat dalam pemeriksaan akhir
+  * Untuk pembuat surat dan pemeriksa surat
+    * Pengirim: `sender`
+    * Penerima: `originator` + semua pemeriksa surat yang bukan `sender`
+    * Teks: "Surat Anda disetujui dan siap dikirim"
