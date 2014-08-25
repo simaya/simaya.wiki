@@ -9,21 +9,21 @@ Notifikasi dikirim oleh "Pengirim" dan ditujukan kepada "Penerima". "Teks" muncu
 
 # Tindakan
 ##Surat
-* Mengirim surat
-  * Untuk penandatangan surat
+* Mengirim surat (`letter-sent`)
+  * Untuk penandatangan surat (`sender`)
     * Pengirim: "TU"
     * Penerima: `sender`
     * Teks: "Surat Anda sudah dikirim"
-  * Untuk TU penerima surat
+  * Untuk TU penerima surat (`recipient`)
     * Pengirim: "TU"
     * Penerima: "TU penerima"
     * Teks: "Ada surat yang perlu diterima"
-* Menolak surat
-  * Untuk pengirim
+* Menolak surat (`letter-rejected`)
+  * Untuk pengirim (`sender`, `originator`, `administrationSender`)
     * Pengirim: "TU penerima"
     * Penerima: `originator` + `sender` + "TU pengirim"
     * Teks: "Surat Anda ditolak"
-* Menerima surat
+* Menerima surat 
   * Untuk penerima
     * Pengirim: "TU penerima"
     * Penerima: "Penerima surat"
