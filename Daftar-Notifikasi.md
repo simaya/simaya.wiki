@@ -23,12 +23,12 @@ Notifikasi dikirim oleh "Pengirim" dan ditujukan kepada "Penerima". "Teks" muncu
     * Pengirim: "TU penerima"
     * Penerima: `originator` + `sender` + "TU pengirim"
     * Teks: "Surat Anda ditolak"
-* Menerima surat 
-  * Untuk penerima
+* Menerima surat  (`letter-received`)
+  * Untuk penerima (`recipient`)
     * Pengirim: "TU penerima"
     * Penerima: "Penerima surat"
     * Teks: "Ada surat baru dari <Pengirim Surat>"
-  * Untuk pengirim
+  * Untuk pengirim (`sender`)
     * Pengirim: "TU penerima"
     * Penerima: `sender`
     * Teks: "Surat untuk <Penerima> sudah diterima"
