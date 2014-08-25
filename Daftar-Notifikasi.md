@@ -81,3 +81,23 @@ Notifikasi dikirim oleh "Pengirim" dan ditujukan kepada "Penerima". "Teks" muncu
         * Pengirim: penulis disposisi
         * Penerima: penerima disposisi
         * Teks: "Disposisi Anda ditolak"
+
+##Buku Alamat
+* Menambahkan kontak
+    * Untuk pengirim kontak
+        * Pengirim: pengguna yang menambahkan kontak
+        * Penerima: pengguna yang kontaknya ditambahkan
+        * Teks: "Kontak anda telah ditambahkan"
+    * Untuk penerima kontak
+        * Pengirim: pengguna yang menambahkan kontak
+        * Penerima: pengguna yang kontaknya ditambahkan
+        * Teks: "Ada yang ingin menambahkan Anda ke daftar kontak"
+* Menolak tambah kontak
+    * Untuk pengirim kontak
+        * Pengirim: pengguna yang menambahkan kontak
+        * Penerima: pengguna yang kontaknya ditambahkan
+        * Teks: "Kontak anda ditolak untuk ditambahkan"
+
+##Lini Masa
+* Status anda dikomentari
+* Status anda disukai
