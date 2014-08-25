@@ -8,6 +8,7 @@
 Notifikasi dikirim oleh "Pengirim" dan ditujukan kepada "Penerima". "Teks" muncul dalam dialog notifikasi di layar.
 
 # Tindakan
+##Surat
 * Mengirim surat
   * Untuk penandatangan surat
     * Pengirim: "TU"
@@ -55,3 +56,28 @@ Notifikasi dikirim oleh "Pengirim" dan ditujukan kepada "Penerima". "Teks" muncu
     * Pengirim: `sender`
     * Penerima: `originator` + semua pemeriksa surat yang bukan `sender`
     * Teks: "Surat Anda disetujui dan siap dikirim"
+
+##Disposisi
+* Mengirim disposisi
+    * Untuk pengirim disposisi
+        * Pengirim: penulis disposisi
+        * Penerima: penerima disposisi
+        * Teks: "Disposisi Anda sudah dikirim"
+    * Untuk penerima disposisi
+        * Pengirim: penulis disposisi
+        * Penerima: penerima disposisi
+        * Teks: "Ada disposisi baru yang perlu dibaca"
+* Menerima dan membaca disposisi
+    * Untuk penerima disposisi
+        * Pengirim: penulis disposisi
+        * Penerima: penerima disposisi
+        * Teks: "Ada disposisi baru yang perlu dibaca"
+    * Untuk pengirim disposisi
+        * Pengirim: penulis disposisi
+        * Penerima: penerima disposisi
+        * Teks: "Disposisi Anda sudah dibaca"
+* Menolak disposisi
+    * Untuk pengirim
+        * Pengirim: penulis disposisi
+        * Penerima: penerima disposisi
+        * Teks: "Disposisi Anda ditolak"
