@@ -37,8 +37,8 @@ Notifikasi dikirim oleh "Pengirim" dan ditujukan kepada "Penerima". "Teks" muncu
     * Pengirim: `currentReviewer`
     * Penerima: `originator` + pemeriksa sebelumnya jika ada
     * Teks: "Surat Anda ditolak dalam pemeriksaan"
-* Membuat surat
-  * Untuk pemeriksa surat
+* Membuat surat (`letter-outgoing`)
+  * Untuk pemeriksa surat (`firstReviewer`)
     * Pengirim: `originator`
     * Penerima: pemeriksa surat pertama
     * Teks: "Ada surat yang perlu diperiksa"
