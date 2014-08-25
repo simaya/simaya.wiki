@@ -42,17 +42,17 @@ Notifikasi dikirim oleh "Pengirim" dan ditujukan kepada "Penerima". "Teks" muncu
     * Pengirim: `originator`
     * Penerima: pemeriksa surat pertama
     * Teks: "Ada surat yang perlu diperiksa"
-* Menyetujui surat dalam pemeriksaan
-  * Untuk pembuat surat
+* Menyetujui surat dalam pemeriksaan (`letter-review-approved`)
+  * Untuk pembuat surat (`originator`)
     * Pengirim: `currentReviewer`
     * Penerima: `originator`
     * Teks: "Surat Anda lolos dalam tahapan pemeriksaan"
-  * Untuk pemeriksa surat berikutnya
+  * Untuk pemeriksa surat berikutnya (`nextReviewer`)
     * Pengirim: `currentReviewer`
     * Penerima: pemeriksa berikutnya
     * Teks: "Ada surat yang perlu diperiksa"
-* Menyetujui surat dalam pemeriksaan akhir
-  * Untuk pembuat surat dan pemeriksa surat
+* Menyetujui surat dalam pemeriksaan akhir (`letter-review-finally-approved`)
+  * Untuk pembuat surat dan pemeriksa surat (`originator`, `reviewers`)
     * Pengirim: `sender`
     * Penerima: `originator` + semua pemeriksa surat yang bukan `sender`
     * Teks: "Surat Anda disetujui dan siap dikirim"
