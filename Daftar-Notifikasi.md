@@ -9,8 +9,8 @@ Notifikasi dikirim oleh "Pengirim" dan ditujukan kepada "Penerima". "Teks" muncu
 
 # Tindakan
 ##Surat
-* Mengirim surat (`letter-sent`)
-  * Untuk penandatangan surat (`sender`)
+* Mengirim surat (Kode notifikasi: `letter-sent`)
+  * Untuk penandatangan surat (Kode penerima notifikasi `sender`)
     * Pengirim: "TU"
     * Penerima: `sender`
     * Teks: "Surat Anda sudah dikirim"
@@ -32,8 +32,8 @@ Notifikasi dikirim oleh "Pengirim" dan ditujukan kepada "Penerima". "Teks" muncu
     * Pengirim: "TU penerima"
     * Penerima: `sender`
     * Teks: "Surat untuk <Penerima> sudah diterima"
-* Menolak surat dalam pemeriksaan
-  * Untuk pembuat surat
+* Menolak surat dalam pemeriksaan (`letter-review-declined`)
+  * Untuk pembuat surat (`reviewers`)
     * Pengirim: `currentReviewer`
     * Penerima: `originator` + pemeriksa sebelumnya jika ada
     * Teks: "Surat Anda ditolak dalam pemeriksaan"
