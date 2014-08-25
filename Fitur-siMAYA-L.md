@@ -47,7 +47,7 @@ Butir pekerjaan
 ===============
 
 * Pembuatan sertifikat CA
-* Tata kelola titik siMAYA-L
+* Tata kelola [titik siMAYA-L](https://github.com/simaya/simaya/wiki/Titik-siMAYA-L)
   * CRUD titik siMAYA-L
   * Pasang/ubah/hapus sertifikat (sertifikat .PEM)
 * Koneksi titik siMAYA-L ke siMAYA
