@@ -16,8 +16,7 @@
 * Disposisi Keluar juga memuat data disposisi sebelumnya juga surat rujukan disposisi
 * Disposisi Keluar bisa didisposisikan lagi ke bawahan
 * Daftar penerima disposisi ditampilkan semua
-![Kominfo.png](https://bitbucket.org/repo/aked4y/images/847940294-Kominfo.png)
 
 ## Contoh
 * Dari 'Bambang Dwi Anggono' akan melakukan disposisi keluar, maka daftar penerimanya adalah 'S. Juliandry Simanungkalit', 'Monika Suharko' dan 'Dirgantara Manurung'. 'Dirgantara Manurung' akan ditampilkan di bawah S. Juliandry Simanungkalit
-![Kominfo.png](https://bitbucket.org/repo/aked4y/images/847940294-Kominfo.png)
+![gambar](https://lh4.googleusercontent.com/Bf4jYVUGpX_psT0jXPRlWV7FNxsqH0_oeLLHS_GxmLf6w1pybkZdc6be16fsuCYenZk1=w1342-h488)
