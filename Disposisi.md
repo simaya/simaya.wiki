@@ -8,7 +8,7 @@
 
 ## Contoh ##
 * 'Bambang Dwi Anggono' bisa membagikan disposisi yang masuk ke 'Sedi Priagusman'
-![gambar](https://lh5.googleusercontent.com/COBdGXrZffdCDL32kWFHMwOQe2g86ftLB_Sm-ieLehH4bTKmlgyPipiK1XEWM61j9nRq=w1342-h488)
+![dispo-masuk](http://s29.postimg.org/5hz1v70l3/dispo_masuk.png)
 
 # Disposisi Keluar
 ## Proses Bisnis
@@ -19,4 +19,4 @@
 
 ## Contoh
 * Dari 'Bambang Dwi Anggono' akan melakukan disposisi keluar, maka daftar penerimanya adalah 'S. Juliandry Simanungkalit', 'Monika Suharko' dan 'Dirgantara Manurung'. 'Dirgantara Manurung' akan ditampilkan di bawah S. Juliandry Simanungkalit
-![gambar](https://lh4.googleusercontent.com/Bf4jYVUGpX_psT0jXPRlWV7FNxsqH0_oeLLHS_GxmLf6w1pybkZdc6be16fsuCYenZk1=w1342-h488)
+![dispo-keluar](http://s10.postimg.org/u8zhkddxl/dispo_keluar.png)
