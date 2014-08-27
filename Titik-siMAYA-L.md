@@ -5,7 +5,7 @@
 1. [Admin Titik] memasang sertifikat dan melakukan instalasi titik siMAYA-L
 1. [Admin Titik] Membuat permintaan penghubungan siMAYA-L
 ```
-Masuk ke admin lokal -> Konsol Admin -> simaya-L
+Masuk ke admin utama di sistem lokal -> Konsol Admin -> simaya-L
 Server S: simaya.layanan.go.id
 Sertifikat: [Unggah]
 [Sambungkan] <- Klik
@@ -26,6 +26,33 @@ Sertifikat : ab:cd:ef:12:34:56 [lihat]
 ```
 1. siMAYA-L terhubung dengan siMAYA
 
+# Sertifikat
+Sertifikat merupakan berkas sertifikat x509 yang valid yang diterbitkan oleh Admin siMAYA. Verifikasi dapat dilakukan dengan cara:
+```
+openssl x509 -noout -in /lokasi/unggah/berkas.crt -issuer -subject -dates -fingerprint
+```
+contoh keluaran:
+```
+issuer= /C=ID/ST=DKI Jakarta/O=Subdit ALK EGOV KOMINFO/CN=egov.kominfo.go.id/emailAddress=cert@egov.kominfo.go.id
+subject= /C=ID/ST=Papua Barat/O=Dinas Kominfo Papua Barat/CN=papuabaratprov.go.id/emailAddress=admin@papuabaratprov.go.id
+notBefore=Aug 27 01:33:59 2014 GMT
+notAfter=Aug 27 01:33:59 2015 GMT
+SHA1 Fingerprint=BB:FE:77:1E:FA:EC:90:E3:AB:8B:77:4A:44:96:E9:78:14:D7:96:33
+```
+
+Berikut adalah informasi yang harus diverifikasi oleh server, jika ada informasi yang tidak sesuai sertifikat yang diunggah harus ditolak
+## Informasi penerbit
+CA/Penerbit (`issuer`) harus sesuai dengan informasi penerbit yang tersimpan dalam setting siMAYA (`certificateIssuer`).
+
+## Titik
+Informasi titik (`subject`) disimpan dalam basis data `node` dan dijadikan sebagai kunci utama. Tidak boleh ada lebih dari satu titik dengan `subject` yang sama.
+
+## Tanda tangan
+Tanda tangan disimpan dalam basis data `node` di bawah dan digunakan sebagai kunci sekunder. Sebuah titik boleh memiliki lebih dari satu sertifikat asalkan hanya satu yang digunakan sebagai sertifikat aktif.
+
+## Masa berlaku
+Sertifikat yang diunggah harus dalam keadaan berlaku sesuai tanggal yang tertera dalam sertifikat. Pada versi pertama kita tidak melihat informasi pencabutan sertifikat (`revocation`)
+
 # Data di siMAYA-L
 
 ## localNode
@@ -43,6 +70,8 @@ Sertifikat : ab:cd:ef:12:34:56 [lihat]
 * `name`: Nama titik (misal: "siMAYA-L Kabupaten Netapubak Selatan")
 * `administrator`: Nama admin titik berupa nama pengguna admin yang valid (misal: "admin.netapubak.selatankab")
 * `publicCert`: Isi sertifikat publik dalam bentuk teks
+* `subject`: Isi informasi `subject` dalam sertifikat
+* `fingerprint`: Kode unik sertifikat
 * `date`: Tanggal node terhubung
 * `state`: `requested`, `connected`, `disabled`
 
