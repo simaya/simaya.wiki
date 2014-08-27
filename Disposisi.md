@@ -8,6 +8,6 @@
 
 ## Contoh ##
 * 'Bambang Dwi Anggono' bisa membagikan disposisi yang masuk ke 'Sedi Priagusman'
-![gambar](https://drive.google.com/file/d/0B1sO6fVdjJ5TY3BTNGwzN2VIbEU/edit?usp=sharing)
+![gambar](https://lh5.googleusercontent.com/COBdGXrZffdCDL32kWFHMwOQe2g86ftLB_Sm-ieLehH4bTKmlgyPipiK1XEWM61j9nRq=w1342-h488)
 
 # Disposisi Keluar
