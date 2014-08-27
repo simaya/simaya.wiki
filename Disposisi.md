@@ -4,7 +4,7 @@
 * Disposisi Masuk didapat dari atasan penerima disposisi
 * Disposisi Masuk juga memuat data disposisi sebelumnya juga surat rujukan disposisi
 * Disposisi Masuk bisa didisposisikan lagi ke bawahan
-* Disposisi yang Masuk bisa dibagikan (share) ke staf lainnya **(!)**
+* Disposisi yang Masuk bisa dibagikan (share) ke staf lainnya :warning: 
 
 ## Contoh ##
 * 'Bambang Dwi Anggono' bisa membagikan disposisi yang masuk ke 'Sedi Priagusman'
@@ -15,7 +15,7 @@
 * Disposisi Keluar didapat dari atasan penerima disposisi
 * Disposisi Keluar juga memuat data disposisi sebelumnya juga surat rujukan disposisi
 * Disposisi Keluar bisa didisposisikan lagi ke bawahan
-* Daftar penerima disposisi ditampilkan semua **(!)**
+* Daftar penerima disposisi ditampilkan semua :warning: 
 
 ## Contoh
 * Dari 'Bambang Dwi Anggono' akan melakukan disposisi keluar, maka daftar penerimanya adalah 'S. Juliandry Simanungkalit', 'Monika Suharko' dan 'Dirgantara Manurung'. 'Dirgantara Manurung' akan ditampilkan di bawah S. Juliandry Simanungkalit
