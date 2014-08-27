@@ -64,3 +64,16 @@
 * Siapa yang memeriksa terakhir? si Atas Nama/TTD? :warning:. Pemeriksa terakhir adalah si Atasnama/TTD
 
 #### Mockup Surat Keluar ###
+* Menggunakan wizard
+* Langkah 1
+![langkah-1](http://s27.postimg.org/48ztg0x5f/simaya_1.png)
+* Langkah 2
+![langkah-2](http://s29.postimg.org/h4rk7ysif/simaya_2.png)
+* Langkah 2 apabila memilih `internal`
+![langkah-2a](http://s17.postimg.org/6fqf928b3/simaya_2a.png)
+* Langkah 2 apabila memilih `eksternal`
+![langkah-2b](http://s13.postimg.org/qj2a3bfef/simaya_2b.png)
+* Langkah 2 apabila memilih `setel nama penerima`
+![langkah-2c](http://s2.postimg.org/kil8uyaqx/simaya_2c.png)
+* Langkah 3
+![langkah-3](http://s11.postimg.org/czwlswvbn/simaya_3.png)
