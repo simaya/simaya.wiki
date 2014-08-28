@@ -56,6 +56,10 @@ Notifikasi dikirim oleh "Pengirim" dan ditujukan kepada "Penerima". "Teks" muncu
     * Pengirim: `sender`
     * Penerima: `originator` + semua pemeriksa surat yang bukan `sender`
     * Teks: "Surat Anda disetujui dan siap dikirim"
+  * Untuk TU pengirim (`administration-sender`)
+    * Pengirim: `sender`
+    * Penerima: "TU pengirim"
+    * Teks: "Ada surat yang perlu diperiksa"
 
 ##Disposisi
 * Mengirim disposisi
