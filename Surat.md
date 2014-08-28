@@ -52,6 +52,7 @@
 * :warning: Siapa saja yang muncul di daftar penerima surat?
 * :pencil: Semua organisasi dan penerima surat yang ada di database (lihat mockup)
 * Setelah surat diperiksa dan disetujui, surat muncul di Tata Usaha
+* Tata Usaha yang berhak mengirimkan surat adalah Tata Usaha si Penanda Tangan. Bukan Tata Usaha si Pembuat Draft Surat
 * Surat akan dikirimkan oleh Tata Usaha setelah Tata Usaha melengkapi data-datanya seperti lampiran, nomor surat dan nomor agenda
 * Surat yang sudah dikirimkan akan muncul di Surat Masuk penerima
 * Surat yang sudah dikirimkan akan muncul di menu Agenda Keluar
