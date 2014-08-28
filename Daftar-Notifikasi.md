@@ -59,7 +59,7 @@ Notifikasi dikirim oleh "Pengirim" dan ditujukan kepada "Penerima". "Teks" muncu
   * Untuk TU pengirim (`administration-sender`)
     * Pengirim: `sender`
     * Penerima: "TU pengirim"
-    * Teks: "Ada surat yang perlu diperiksa"
+    * Teks: "Ada surat yang perlu dikirim"
 
 ##Disposisi
 * Mengirim disposisi
