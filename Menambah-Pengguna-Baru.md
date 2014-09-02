@@ -10,7 +10,7 @@ Mockup menambah pengguna baru dari konsol admin menggunakan wizard tiga langkah.
 
 * Langkah ketiga : memilih jenis pengguna
 ![Langkah-3](http://s17.postimg.org/t98clk74f/tambah_pengguna_3.png)
-Pada langkah ketiga ini, ketika memilih jenis pengguna tertentu, maka kewenangan dibawahnya akan otomatis tercentang sesuai dengan jenis pengguna yang dipilih.
+Pada langkah ketiga ini, ketika memilih jenis pengguna tertentu, maka kewenangan dibawahnya akan otomatis tercentang sesuai dengan jenis pengguna yang dipilih. Contohnya apabila memilih jenis pengguna `Staf`, maka pada bagian kewenangan "Surat, Disposisi, Template, Log Surat, Agenda" akan otomatis tercentang.
 
 * Jenis Pengguna dan Kewenangannya
    * `Staf` : Surat, Disposisi, Template, Log Surat, Agenda
