@@ -22,4 +22,4 @@
 ![dispo-keluar](http://s10.postimg.org/u8zhkddxl/dispo_keluar.png)
 
 ## Catatan
-* disposisi lompat struktur, secara default ditembuskan ke atasannya, ada opsi (centang) untuk tidak menembuskan. sifat tembusannya 'sharing'
+* disposisi lompat struktur, secara default ditembuskan ke atasannya, ada opsi (centang) untuk tidak menembuskan. sifat tembusannya `sharing`
