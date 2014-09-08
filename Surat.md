@@ -78,3 +78,7 @@
 ![langkah-2c](http://s2.postimg.org/kil8uyaqx/simaya_2c.png)
 * Langkah 3
 ![langkah-3](http://s11.postimg.org/czwlswvbn/simaya_3.png)
+
+## Catatan
+* surat bersifat rahasia, hanya penerima yang bisa membuka suratnya
+* antar surat yang satu dengan yang lainnya, bisa dikaitkan
