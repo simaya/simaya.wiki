@@ -20,3 +20,6 @@
 ## Contoh
 * Dari 'Bambang Dwi Anggono' akan melakukan disposisi keluar, maka daftar penerimanya adalah 'S. Juliandry Simanungkalit', 'Monika Suharko' dan 'Dirgantara Manurung'. 'Dirgantara Manurung' akan ditampilkan di bawah S. Juliandry Simanungkalit
 ![dispo-keluar](http://s10.postimg.org/u8zhkddxl/dispo_keluar.png)
+
+## Catatan
+* disposisi lompat struktur, secara default ditembuskan ke atasannya, ada opsi (centang) untuk tidak menembuskan. sifat tembusannya 'sharing'
