@@ -2,11 +2,11 @@ Ditambahkan menu `Daftar Jenis Surat` di admin dimana admin dapat menambahkan je
 
 Berikut mockupnya.
 
-![gambar-1](http://s17.postimg.org/822wqesf3/Cuplikan_layar_dari_2014_10_09_16_21_06.png)
+![gambar-1](http://s28.postimg.org/kv2d2gi4t/Cuplikan_layar_dari_2014_10_09_16_44_57.png)
 
 Klik tombol `Tambah` untuk menambah jenis surat baru
 
-![gambar-2](http://s2.postimg.org/n3qhray7d/Cuplikan_layar_dari_2014_10_09_16_21_21.png)
+![gambar-2](http://s30.postimg.org/md0og9g8h/Cuplikan_layar_dari_2014_10_09_16_40_59.png)
 
 Jenis surat yang sudah ditambahkan akan muncul saat pengguna membuat surat keluar, tepatnya pada langkah ketiga.
 
