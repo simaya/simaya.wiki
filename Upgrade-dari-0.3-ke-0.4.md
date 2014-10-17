@@ -10,3 +10,7 @@ $ DB=simayamaster HOST=<jikaperlu> node tools/migrate-letter-date.js
 $ DB=simayamaster HOST=<jikaperlu> node tools/migrate-letter-date-2.js
 $ npm start
 ```
+
+Catatan : 
+* migrate-letter-date.js < Migrasi data agar pencarian tanggal bisa dilakukan
+* migrate-letter-date-2.js < Catatan tanggal disimpan sebagai string, data lama harus dimigrasi.
