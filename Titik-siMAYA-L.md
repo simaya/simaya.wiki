@@ -1,3 +1,20 @@
+# Persiapan instalasi
+
+1. Buat sertifikat dari CA Simaya-dev
+1. Clone simaya dari lumbung `github.com/mdamt/simaya` dari cabang `l` 
+1. Membuat kode instalasi, dengan menjalankan
+```
+$ uuidgen
+```
+   Catat hasil keluaran di atas dan masukkan dalam berkas `installation-id.txt`
+
+4. Buat admin dengan skrip `tools/init-admin.js`
+1. Nyalakan simaya dengan perintah:
+```
+DB=<NAMA-DB> PORT=<BOLEH-5000> INSTALL=local PUSHMODE=none INSTALL_ID="<KODE-INSTALASI-DI-ATAS>" /usr/bin/node app
+```
+6. Buat struktur instansi dan pengguna baru
+
 # Proses pembuatan Titik
 
 1. [Admin Titik] Membuat permintaan sertifikat
