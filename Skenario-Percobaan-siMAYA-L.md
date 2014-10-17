@@ -7,4 +7,3 @@
 1. Berkirim surat antara pengguna di siMAYA-L ke pengguna siMAYA
 1. Berkirim surat antara pengguna di siMAYA ke pengguna siMAYA-L
 1. Berkirim surat antara pengguna di siMAYA-L ke pengguna siMAYA-L
-1. Lakukan sinkronisasi
