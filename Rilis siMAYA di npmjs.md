@@ -1,4 +1,4 @@
-## siMAYA NPM Packages
+## Langkah-langkah rilis siMAYA di npmjs
 
 * Clone repo simaya
 * cd simaya
