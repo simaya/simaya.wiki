@@ -19,16 +19,17 @@
 **Sebuah instansi sudah ada di Master, misal instansi_B. Instansi ini sudah memiliki pengguna, struktur instansi berikut jabatannya dan ingin memisahkan diri sebagai Lokal_B.**
 
 1. Pada basis data Master, koleksi user, jobTitle, dan organization diekspor dengan filter nama instansi_B. Lihat skrip.
-2. Di Master, dibuatkan kunci sambungan atas nama admin_B (sebuah akun localadmin untuk instansi_B)
-3. Lokal_B dideploy dengan installationId. user, jobTitle, dan organization dari Master diimpor ke basis data.
-4. Skrip migrate-simaya-l.js dijalankan dengan installationId. Skrip ini akan menandai user, jobTitle, dan organization dengan 'origin:installationId', mengganti username dengan u+installationId:username.
-5. Di Lokal_B, diajukan sambungan berdasarkan kunci dari admin_B. Disambungkan. Disinkronkan.
-6. Seluruh data Master akan dibawa ke Lokal_B dan menimpa apa yang ada di Lokal_B, kecuali : 
+2. Di Master, dibuatkan sebuah akun dengan role localadmin, misal admin_B. akun ini dibuat khusus untuk memanajemen sambungan.
+3. Di Master, dibuatkan kunci sambungan atas nama admin_B di atas.
+4. Lokal_B dideploy dengan installationId. user, jobTitle, dan organization dari Master diimpor ke basis data.
+5. Skrip migrate-simaya-l.js dijalankan dengan installationId. Skrip ini akan menandai user, jobTitle, dan organization dengan 'origin:installationId', mengganti username dengan u+installationId:username.
+6. Di Lokal_B, diajukan sambungan berdasarkan kunci dari admin_B. Disambungkan. Disinkronkan.
+7. Seluruh data Master akan dibawa ke Lokal_B dan menimpa apa yang ada di Lokal_B, kecuali : 
    - user yang terkait dengan instansi_B (profile.organization != instansi_B), misal admin_B
    - jabatan yang terkait dengan instansi_B (organization != instansi_B)
    - instansi yang terkait dengan instansi_B (path != instansi_B & origin != installationId). Seluruh instansi_B di Master diabaikan.
-7. Data user, jabatan dan instansi yang terkait dengan instansi_B di Lokal_B akan dibawa ke Master dan menimpa apa yang ada di Master, selain itu diabaikan.
-8. Sinkron selesai. Tertib.
+8. Data user, jabatan dan instansi yang terkait dengan instansi_B di Lokal_B akan dibawa ke Master dan menimpa apa yang ada di Master, selain itu diabaikan.
+9. Sinkron selesai. Tertib.
 
 ####Skrip ekspor
 ```
