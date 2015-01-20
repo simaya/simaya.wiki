@@ -16,7 +16,7 @@
 7. Sinkron selesai. Tertib.
 
 ###Skenario 2
-**Sebuah instansi yang sudah ada di Master, misal instansi_B. Instansi ini sudah memiliki pengguna, struktur instansi berikut jabatannya. Ingin memisahkan diri sebagai Lokal_B.**
+**Sebuah instansi sudah ada di Master, misal instansi_B. Instansi ini sudah memiliki pengguna, struktur instansi berikut jabatannya dan ingin memisahkan diri sebagai Lokal_B.**
 
 1. Pada basis data Master, koleksi user, jobTitle, dan organization diekspor dengan filter nama instansi_B. Lihat skrip.
 2. Di Master, dibuatkan kunci sambungan atas nama admin_B (sebuah akun localadmin untuk instansi_B)
@@ -29,6 +29,13 @@
    - instansi yang terkait dengan instansi_B (path != instansi_B & origin != installationId). Seluruh instansi_B di Master diabaikan.
 7. Seluruh data Lokal akan dibawa ke Master dan menimpa apa yang ada di Master, tanpa terkecuali.
 8. Sinkron selesai. Tertib.
+
+####Skrip ekspor
+```
+mongoexport -d simayamaster --collection user -q "{'profile.organization':{'\$regex':'^Kementerian Hukum dan Hak Asasi Manusia'}}" > user.kumham.json
+mongoexport -d simayamaster --collection jobTitle -q "{organization:{'\$regex':'^Kementerian Hukum dan Hak Asasi Manusia'}} > jobtitle.kumham.json
+mongoexport -d simayamaster --collection organization -q "{'path':{'\$regex':'^Kementerian Hukum dan Hak Asasi Manusia'}}" > org.kumham.json
+```
 
 ###Skenario 3
 **Sebuah sistem siMAYA milik instansi_C sudah berjalan dan berfungsi selama beberapa waktu, ingin bergabung dengan Master sebagai Lokal_C. sistem siMAYA milik instansi_C ini sudah memiliki pengguna, struktur instansi berikut jabatannya.**
@@ -47,9 +54,3 @@
 
 
 
-####Skrip ekspor
-```
-mongoexport -d simayamaster --collection user -q "{'profile.organization':{'\$regex':'^Kementerian Hukum dan Hak Asasi Manusia'}}" > user.kumham.json
-mongoexport -d simayamaster --collection jobTitle -q "{organization:{'\$regex':'^Kementerian Hukum dan Hak Asasi Manusia'}} > jobtitle.kumham.json
-mongoexport -d simayamaster --collection organization -q "{'path':{'\$regex':'^Kementerian Hukum dan Hak Asasi Manusia'}}" > org.kumham.json
-```
