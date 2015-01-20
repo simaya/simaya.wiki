@@ -2,36 +2,39 @@ Master : Simaya Utama yang menjadi induk
 Lokal : Simaya Lokal yang ditautkan ke Master
 
 ### Skenario 1
-1. Sebuah instansi baru, (misal,A, belum pernah ada di Master) ingin bergabung sebagai Lokal.
-2. Lokal A dideploy (dengan installationId), dibuatkan struktur instansi yang lengkap, user-user yang lengkap, berikut jabatannya pada struktur instansi.
-3. Di Master dibuatkan instansi A (kosong, tanpa struktur) dan sebuah akun localadmin (misal, admin.A) yang dikaitkan dengan instansi A.
-4. Di Master, dibuatkan kunci sambungan atas nama admin.A
-5. Di Lokal A, diajukan sambungan berdasarkan kunci dari admin.A. Disambungkan. Disinkronkan.
-6. Seluruh data Master akan dibawa ke Lokal dan menimpa apa yang ada di Lokal, kecuali : 
+1. Sebuah instansi baru, misalnya instansi_A, (belum pernah ada di Master) ingin bergabung sebagai Lokal_A.
+2. Lokal_A dideploy (dengan installationId), dibuatkan struktur instansi yang lengkap, user-user yang lengkap, berikut jabatannya pada struktur instansi.
+3. Di Master dibuatkan instansi_A (kosong, tanpa struktur) dan sebuah akun localadmin, misalnya admin_A, yang dikaitkan dengan instansi_A.
+4. Di Master, dibuatkan kunci sambungan atas nama admin_A.
+5. Di Lokal_A, diajukan sambungan berdasarkan kunci dari admin_A. Disambungkan. Disinkronkan.
+6. Seluruh data Master akan dibawa ke Lokal_A dan menimpa apa yang ada di Lokal_A, kecuali : 
 
-- user yang terkait dengan instansi A (profile.organization != instansiA), misal admin.A
-- jabatan yang terkait dengan instansi A (organization != instansiA)
-- instansi yang terkait dengan instansi A (path != instansiA & origin != installationId), misal, instansi A yang kosong tanpa struktur
+- user yang terkait dengan instansi_A (profile.organization != instansi_A), misal admin_A
+- jabatan yang terkait dengan instansi_A (organization != instansi_A)
+- instansi yang terkait dengan instansi_A (path != instansi_A & origin != installationId), misal, instansi_A yang kosong tanpa struktur
 
-7. Seluruh data Lokal akan dibawa ke Master dan menimpa apa yang ada di Master, tanpa terkecuali.
+7. Seluruh data Lokal_A akan dibawa ke Master dan menimpa apa yang ada di Master, tanpa terkecuali.
 8. Sinkron selesai. Tertib.
 
 ### Skenario 2
-- Sebuah instansi yang sudah ada di Master, misal instansiB. Instansi ini sudah memiliki pengguna, struktur instansi berikut jabatannya. Ingin memisahkan diri sebagai Lokal B.
-- Pada basis data Master, koleksi user, jobTitle, dan organization diekspor dengan filter nama instansiB.
+1. Sebuah instansi yang sudah ada di Master, misal instansi_B. Instansi ini sudah memiliki pengguna, struktur instansi berikut jabatannya. Ingin memisahkan diri sebagai Lokal_B.
+2. Pada basis data Master, koleksi user, jobTitle, dan organization diekspor dengan filter nama instansi_B.
 contoh : 
+
 ```
 mongoexport -d simayamaster --collection user -q "{'profile.organization':{'\$regex':'^Kementerian Hukum dan Hak Asasi Manusia'}}" > user.kumham.json
 mongoexport -d simayamaster --collection jobTitle -q "{organization:{'\$regex':'^Kementerian Hukum dan Hak Asasi Manusia'}} > jobtitle.kumham.json
 mongoexport -d simayamaster --collection organization -q "{'path':{'\$regex':'^Kementerian Hukum dan Hak Asasi Manusia'}}" > org.kumham.json
 ```
-- Lokal B dideploy dengan installationId. user, jobTitle, dan organization dari Master diimpor ke basis data.
-- Skrip migrate-simaya-l.js dijalankan. Menandai user, jobTitle, dan organization dengan 'origin:installationId', mengganti username dengan u+installationId:username.
-- Di Master, dibuatkan kunci sambungan atas nama admin.B (akun localadmin untuk instansiB)
-- Di Lokal B, diajukan sambungan berdasarkan kunci dari admin.B. Disambungkan. Disinkronkan.
-- Seluruh data Master akan dibawa ke Lokal dan menimpa apa yang ada di Lokal, kecuali : 
-1. user yang terkait dengan instansi B (profile.organization != instansiB), misal admin.B
-2. jabatan yang terkait dengan instansi B (organization != instansiB)
-3. instansi yang terkait dengan instansi B (path != instansiB & origin != installationId). Seluruh instansi B di Master diabaikan.
-- Seluruh data Lokal akan dibawa ke Master dan menimpa apa yang ada di Master, tanpa terkecuali.
-- Sinkron selesai. Tertib.
+3. Lokal_B dideploy dengan installationId. user, jobTitle, dan organization dari Master diimpor ke basis data.
+4. Skrip migrate-simaya-l.js dijalankan. Skrip ini akan menandai user, jobTitle, dan organization dengan 'origin:installationId', mengganti username dengan u+installationId:username.
+5. Di Master, dibuatkan kunci sambungan atas nama admin_B (sebuah akun localadmin untuk instansi_B)
+6. Di Lokal_B, diajukan sambungan berdasarkan kunci dari admin_B. Disambungkan. Disinkronkan.
+7. Seluruh data Master akan dibawa ke Lokal_B dan menimpa apa yang ada di Lokal_B, kecuali : 
+
+- user yang terkait dengan instansi B (profile.organization != instansiB), misal admin.B
+- jabatan yang terkait dengan instansi B (organization != instansiB)
+- instansi yang terkait dengan instansi B (path != instansiB & origin != installationId). Seluruh instansi B di Master diabaikan.
+
+8. Seluruh data Lokal akan dibawa ke Master dan menimpa apa yang ada di Master, tanpa terkecuali.
+9. Sinkron selesai. Tertib.
