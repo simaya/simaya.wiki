@@ -3,9 +3,9 @@
 
 ### Skenario 1
 1. Sebuah instansi baru, misalnya instansi_A (belum pernah ada di Master) ingin bergabung sebagai Lokal_A.
-2. Lokal_A dideploy (dengan installationId), dibuatkan struktur instansi yang lengkap, user-user yang lengkap, berikut jabatannya pada struktur instansi.
-3. Di Master dibuatkan instansi_A (kosong, tanpa struktur) dan sebuah akun localadmin, misalnya admin_A, yang dikaitkan dengan instansi_A.
-4. Di Master, dibuatkan kunci sambungan atas nama admin_A.
+2. Di Master dibuatkan instansi_A (kosong, tanpa struktur) dan sebuah akun localadmin, misalnya admin_A, yang dikaitkan dengan instansi_A.
+3. Di Master, dibuatkan kunci sambungan atas nama admin_A.
+4. Lokal_A dideploy (dengan installationId), dibuatkan struktur instansi yang lengkap, user-user yang lengkap, berikut jabatannya pada struktur instansi.
 5. Di Lokal_A, diajukan sambungan berdasarkan kunci dari admin_A. Disambungkan. Disinkronkan.
 6. Seluruh data Master akan dibawa ke Lokal_A dan menimpa apa yang ada di Lokal_A, kecuali : 
    - user yang terkait dengan instansi_A (profile.organization != instansi_A), misal admin_A
@@ -24,9 +24,9 @@ mongoexport -d simayamaster --collection user -q "{'profile.organization':{'\$re
 mongoexport -d simayamaster --collection jobTitle -q "{organization:{'\$regex':'^Kementerian Hukum dan Hak Asasi Manusia'}} > jobtitle.kumham.json
 mongoexport -d simayamaster --collection organization -q "{'path':{'\$regex':'^Kementerian Hukum dan Hak Asasi Manusia'}}" > org.kumham.json
 ```
-3. Lokal_B dideploy dengan installationId. user, jobTitle, dan organization dari Master diimpor ke basis data.
-4. Skrip migrate-simaya-l.js dijalankan. Skrip ini akan menandai user, jobTitle, dan organization dengan 'origin:installationId', mengganti username dengan u+installationId:username.
-5. Di Master, dibuatkan kunci sambungan atas nama admin_B (sebuah akun localadmin untuk instansi_B)
+3. Di Master, dibuatkan kunci sambungan atas nama admin_B (sebuah akun localadmin untuk instansi_B)
+4. Lokal_B dideploy dengan installationId. user, jobTitle, dan organization dari Master diimpor ke basis data.
+5. Skrip migrate-simaya-l.js dijalankan. Skrip ini akan menandai user, jobTitle, dan organization dengan 'origin:installationId', mengganti username dengan u+installationId:username.
 6. Di Lokal_B, diajukan sambungan berdasarkan kunci dari admin_B. Disambungkan. Disinkronkan.
 7. Seluruh data Master akan dibawa ke Lokal_B dan menimpa apa yang ada di Lokal_B, kecuali : 
 
