@@ -8,9 +8,9 @@
 4. Di Master, dibuatkan kunci sambungan atas nama admin_A.
 5. Di Lokal_A, diajukan sambungan berdasarkan kunci dari admin_A. Disambungkan. Disinkronkan.
 6. Seluruh data Master akan dibawa ke Lokal_A dan menimpa apa yang ada di Lokal_A, kecuali : 
-- user yang terkait dengan instansi_A (profile.organization != instansi_A), misal admin_A
-- jabatan yang terkait dengan instansi_A (organization != instansi_A)
-- instansi yang terkait dengan instansi_A (path != instansi_A & origin != installationId), misal, instansi_A yang kosong tanpa struktur
+   - user yang terkait dengan instansi_A (profile.organization != instansi_A), misal admin_A
+   - jabatan yang terkait dengan instansi_A (organization != instansi_A)
+   - instansi yang terkait dengan instansi_A (path != instansi_A & origin != installationId), misal, instansi_A yang kosong tanpa struktur
 7. Seluruh data Lokal_A akan dibawa ke Master dan menimpa apa yang ada di Master, tanpa terkecuali.
 8. Sinkron selesai. Tertib.
 
