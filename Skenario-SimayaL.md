@@ -1,8 +1,8 @@
-Master : Simaya Utama yang menjadi induk
-Lokal : Simaya Lokal yang ditautkan ke Master
+- Master : Simaya Utama yang menjadi induk
+- Lokal : Simaya Lokal yang ditautkan ke Master
 
 ### Skenario 1
-1. Sebuah instansi baru, misalnya instansi_A, (belum pernah ada di Master) ingin bergabung sebagai Lokal_A.
+1. Sebuah instansi baru, misalnya instansi_A (belum pernah ada di Master) ingin bergabung sebagai Lokal_A.
 2. Lokal_A dideploy (dengan installationId), dibuatkan struktur instansi yang lengkap, user-user yang lengkap, berikut jabatannya pada struktur instansi.
 3. Di Master dibuatkan instansi_A (kosong, tanpa struktur) dan sebuah akun localadmin, misalnya admin_A, yang dikaitkan dengan instansi_A.
 4. Di Master, dibuatkan kunci sambungan atas nama admin_A.
