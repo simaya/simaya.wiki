@@ -30,9 +30,9 @@ mongoexport -d simayamaster --collection organization -q "{'path':{'\$regex':'^K
 6. Di Lokal_B, diajukan sambungan berdasarkan kunci dari admin_B. Disambungkan. Disinkronkan.
 7. Seluruh data Master akan dibawa ke Lokal_B dan menimpa apa yang ada di Lokal_B, kecuali : 
 
-- user yang terkait dengan instansi B (profile.organization != instansiB), misal admin.B
-- jabatan yang terkait dengan instansi B (organization != instansiB)
-- instansi yang terkait dengan instansi B (path != instansiB & origin != installationId). Seluruh instansi B di Master diabaikan.
+   - user yang terkait dengan instansi B (profile.organization != instansiB), misal admin.B
+   - jabatan yang terkait dengan instansi B (organization != instansiB)
+   - instansi yang terkait dengan instansi B (path != instansiB & origin != installationId). Seluruh instansi B di Master diabaikan.
 
 8. Seluruh data Lokal akan dibawa ke Master dan menimpa apa yang ada di Master, tanpa terkecuali.
 9. Sinkron selesai. Tertib.
