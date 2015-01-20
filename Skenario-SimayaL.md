@@ -1,7 +1,7 @@
 - Master : Simaya Utama yang menjadi induk
 - Lokal : Simaya Lokal yang ditautkan ke Master
 
-### Skenario 1
+###Skenario 1
 **Sebuah instansi baru, misalnya instansi_A (belum pernah ada di Master) ingin bergabung sebagai Lokal_A.**
 
 1. Di Master dibuatkan instansi_A (kosong, tanpa struktur) dan sebuah akun localadmin, misalnya admin_A, yang dikaitkan dengan instansi_A.
@@ -15,15 +15,10 @@
 6. Seluruh data Lokal_A akan dibawa ke Master dan menimpa apa yang ada di Master, tanpa terkecuali.
 7. Sinkron selesai. Tertib.
 
-### Skenario 2
+###Skenario 2
 **Sebuah instansi yang sudah ada di Master, misal instansi_B. Instansi ini sudah memiliki pengguna, struktur instansi berikut jabatannya. Ingin memisahkan diri sebagai Lokal_B.**
 
-1. Pada basis data Master, koleksi user, jobTitle, dan organization diekspor dengan filter nama instansi_B. contoh : 
-```
-mongoexport -d simayamaster --collection user -q "{'profile.organization':{'\$regex':'^Kementerian Hukum dan Hak Asasi Manusia'}}" > user.kumham.json
-mongoexport -d simayamaster --collection jobTitle -q "{organization:{'\$regex':'^Kementerian Hukum dan Hak Asasi Manusia'}} > jobtitle.kumham.json
-mongoexport -d simayamaster --collection organization -q "{'path':{'\$regex':'^Kementerian Hukum dan Hak Asasi Manusia'}}" > org.kumham.json
-```
+1. Pada basis data Master, koleksi user, jobTitle, dan organization diekspor dengan filter nama instansi_B. Lihat skrip.
 2. Di Master, dibuatkan kunci sambungan atas nama admin_B (sebuah akun localadmin untuk instansi_B)
 3. Lokal_B dideploy dengan installationId. user, jobTitle, dan organization dari Master diimpor ke basis data.
 4. Skrip migrate-simaya-l.js dijalankan dengan installationId. Skrip ini akan menandai user, jobTitle, dan organization dengan 'origin:installationId', mengganti username dengan u+installationId:username.
@@ -36,7 +31,6 @@ mongoexport -d simayamaster --collection organization -q "{'path':{'\$regex':'^K
 8. Sinkron selesai. Tertib.
 
 ###Skenario 3
-### Skenario 2
 **Sebuah sistem siMAYA milik instansi_C sudah berjalan dan berfungsi selama beberapa waktu, ingin bergabung dengan Master sebagai Lokal_C. sistem siMAYA milik instansi_C ini sudah memiliki pengguna, struktur instansi berikut jabatannya.**
 
 1. Di Master, dibuatkan instansi_C (kosong, tanpa struktur) berikut user localadmin-nya, misal admin_C.
@@ -50,3 +44,12 @@ mongoexport -d simayamaster --collection organization -q "{'path':{'\$regex':'^K
    - instansi yang terkait dengan instansi_C (path != instansi_B & origin != installationId). Seluruh instansi_C di Master diabaikan.
 7. Seluruh data Lokal_C akan dibawa ke Master dan menimpa apa yang ada di Master, tanpa terkecuali.
 8. Sinkron selesai. Tertib.
+
+
+
+####Skrip ekspor
+```
+mongoexport -d simayamaster --collection user -q "{'profile.organization':{'\$regex':'^Kementerian Hukum dan Hak Asasi Manusia'}}" > user.kumham.json
+mongoexport -d simayamaster --collection jobTitle -q "{organization:{'\$regex':'^Kementerian Hukum dan Hak Asasi Manusia'}} > jobtitle.kumham.json
+mongoexport -d simayamaster --collection organization -q "{'path':{'\$regex':'^Kementerian Hukum dan Hak Asasi Manusia'}}" > org.kumham.json
+```
