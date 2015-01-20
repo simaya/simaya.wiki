@@ -12,7 +12,7 @@
    - user yang terkait dengan instansi_A (profile.organization != instansi_A), misal admin_A
    - jabatan yang terkait dengan instansi_A (organization != instansi_A)
    - instansi yang terkait dengan instansi_A (path != instansi_A & origin != installationId), misal, instansi_A yang kosong tanpa struktur
-6. Seluruh data Lokal_A akan dibawa ke Master dan menimpa apa yang ada di Master, tanpa terkecuali.
+6. Data user, jabatan dan instansi yang terkait dengan instansi_A di Lokal_A akan dibawa ke Master dan menimpa apa yang ada di Master, selain itu diabaikan.
 7. Sinkron selesai. Tertib.
 
 ###Skenario 2
@@ -27,7 +27,7 @@
    - user yang terkait dengan instansi_B (profile.organization != instansi_B), misal admin_B
    - jabatan yang terkait dengan instansi_B (organization != instansi_B)
    - instansi yang terkait dengan instansi_B (path != instansi_B & origin != installationId). Seluruh instansi_B di Master diabaikan.
-7. Seluruh data Lokal akan dibawa ke Master dan menimpa apa yang ada di Master, tanpa terkecuali.
+7. Data user, jabatan dan instansi yang terkait dengan instansi_B di Lokal_B akan dibawa ke Master dan menimpa apa yang ada di Master, selain itu diabaikan.
 8. Sinkron selesai. Tertib.
 
 ####Skrip ekspor
@@ -49,7 +49,7 @@ mongoexport -d simayamaster --collection organization -q "{'path':{'\$regex':'^K
    - user yang terkait dengan instansi_C (profile.organization != instansi_C), misal admin_C
    - jabatan yang terkait dengan instansi_C (organization != instansi_C)
    - instansi yang terkait dengan instansi_C (path != instansi_B & origin != installationId). Seluruh instansi_C di Master diabaikan.
-7. Seluruh data Lokal_C akan dibawa ke Master dan menimpa apa yang ada di Master, tanpa terkecuali.
+7. Data user, jabatan dan instansi yang terkait dengan instansi_C di Lokal_C akan dibawa ke Master dan menimpa apa yang ada di Master, selain itu diabaikan.
 8. Sinkron selesai. Tertib.
 
 
